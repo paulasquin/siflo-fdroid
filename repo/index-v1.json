@@ -1,0 +1,380 @@
+{
+  "repo": {
+    "timestamp": 1797715319000,
+    "version": 20002,
+    "name": "Siflo",
+    "icon": "siflo.png",
+    "address": "https://fdroid.siflo.app/repo",
+    "description": "Siflo for phones without Google services: the same app as on Google Play, built without any Google library, by Guardia SAS. Messages, signals and SOS hop from phone to phone, with or without a network. https://siflo.app/fdroid/"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeNet",
+        "TetheredNet",
+        "UpstreamNonFree"
+      ],
+      "authorName": "Guardia SAS",
+      "categories": [
+        "Messaging",
+        "Navigation"
+      ],
+      "suggestedVersionCode": "430099",
+      "license": "LicenseRef-Proprietary",
+      "webSite": "https://siflo.app",
+      "added": 1797715310000,
+      "packageName": "app.siflo",
+      "lastUpdated": 1797715311000,
+      "localized": {
+        "en-US": {
+          "description": "Canyoning, climbing, caving, mountaineering, skiing, hiking, kayaking, expeditions: when there is no network, the waterfall roars or a ridge hides your partner, Siflo keeps your group in touch. Signals, messages, photos, voice and SOS hop from phone to phone, with or without a network.\n\nWORKS OFFLINE\n\u2022 Messages hop from phone to phone over Bluetooth, long range on compatible phones.\n\u2022 If one member has 4G, the whole group benefits: internet relays link distant sub-groups, and take over from each other if one stops answering.\n\u2022 Messages are kept and handed over to latecomers.\n\u2022 Range test mode: see which phones you reach, over which link and how far, and record the session to prepare a canyon or cave outing.\n\nONE TAP, EVERYONE KNOWS\n\u2022 STOP, OK, Give rope, Pull up the rope: the whistle codes as big buttons, usable with gloves or a wet screen.\n\u2022 Each signal arrives with the name of who sent it, as vibrations, whistle blasts and a full-screen alert.\n\u2022 You see who received it, who saw it, and who has not yet.\n\nON YOUR WATCH\n\u2022 Amazfit watches (Zepp OS 3 or newer): signals, quick replies and SOS, from the Siflo app in the Zepp store.\n\u2022 Signals you receive buzz on your wrist. The watch works through your phone: it holds no key and sends nothing when the phone is out of reach.\n\nEVERYTHING TO COMMUNICATE ON AN OUTING\n\u2022 Text messages, photos and short voice messages to the group or to one person; reactions, edits and deletions.\n\u2022 One-to-one voice calls over the internet, end-to-end encrypted, ringing like a phone call.\n\u2022 Group topo: the pages and PDFs of the route description, kept on every member's phone and readable without network.\n\u2022 Before you go: a checklist per activity, and an offline safety sheet to call for help and signal to rescuers.\n\u2022 SOS with your position, relayed to every Siflo user in range, that keeps ringing with the screen off; also by SMS to the numbers your group chose.\n\u2022 From a partner's link (a guide, a canyon base), a group with its verified rescuers.\n\u2022 Your own signals for any activity, and your position shared only when you decide.\n\u2022 Chat backgrounds for each activity, and a group photo chosen by the admins.\n\nPRIVATE BY DESIGN\n\u2022 No account, no phone number, no ads.\n\u2022 End-to-end encryption: not even our relay servers can read your messages.\n\u2022 The protocol is checked with formal proof tools and tested against malformed or crafted messages.\n\u2022 Your position is only shared with your consent. In an SOS, every Siflo phone in range can read it, so rescuers can find you.\n\u2022 Strangers in range see a public name, and your nickname only in an SOS. They can, however, recognize your phone from one outing to the next.\n\nSiflo is free and will stay free.\n\nSiflo adds to your whistle and radio; it does not replace them. Radio does not go through rock.\n\nTHIS F-DROID BUILD\n\u2022 The same Siflo as on Google Play, built without any Google library: no Google Play services, no Firebase.\n\u2022 So it has no Wi-Fi links through Nearby, no Wear OS or Garmin watch, no tips and no push: with the internet relay on, Siflo asks the relay itself, which takes a little more battery.\n\u2022 Signed with Siflo's own key, not Google Play's: it cannot update a Siflo installed from Google Play, nor the reverse. To switch, uninstall the other one first.\n",
+          "featureGraphic": "featureGraphic_SM6pI9O8z2m2a32EjfiGoNUls3zdHyE-4aPhQ8fnEis=.png",
+          "icon": "icon_PALYY3bKnA9RRxKigr73af3ozbOfw0KKOHw-TyzQvLg=.png",
+          "name": "Siflo",
+          "phoneScreenshots": [
+            "01-offgrid.png",
+            "02-chat.png",
+            "03-talkie.png",
+            "04-film.png",
+            "05-light.png",
+            "06-point-sun.png",
+            "07-signals.png",
+            "08-sos.png"
+          ],
+          "summary": "Messages, signals, 3D maps and routes for your group, even without internet.",
+          "whatsNew": "New tab bar, with the Siflo button at its end.\nVoice calls over the internet.\nLocked chats behind a secret code.\nSignals (now a whistle) and talkie between two people, once both agree.\nA contact-link chat joins the ordinary one, talkie, calls and Signals included.\nReplay the introduction from the guide.\nGroup map: satellite, relief and snow.\nTen more languages, Arabic and Ukrainian among them.\nPost-quantum encryption for contacts and servers.\n"
+        },
+        "fr-FR": {
+          "description": "Canyon, escalade, sp\u00e9l\u00e9o, alpinisme, ski, rando, kayak, exp\u00e9dition\u00a0: quand le r\u00e9seau manque, que la cascade gronde ou qu'une ar\u00eate cache votre partenaire, Siflo garde votre groupe en contact. Signaux, messages, photos, vocaux et SOS passent de t\u00e9l\u00e9phone en t\u00e9l\u00e9phone, avec ou sans r\u00e9seau.\n\nFONCTIONNE HORS LIGNE\n\u2022 Les messages sautent de t\u00e9l\u00e9phone en t\u00e9l\u00e9phone par Bluetooth, en longue port\u00e9e sur les t\u00e9l\u00e9phones compatibles.\n\u2022 Si un membre capte la 4G, tout le groupe en profite\u00a0: des relais internet font le lien entre des sous-groupes \u00e9loign\u00e9s, et prennent le relais l'un de l'autre si l'un ne r\u00e9pond plus.\n\u2022 Les messages sont gard\u00e9s et transmis \u00e0 ceux qui arrivent plus tard.\n\u2022 Mode test de port\u00e9e\u00a0: voyez quels t\u00e9l\u00e9phones vous atteignez, par quel lien et \u00e0 quelle distance, et enregistrez la session pour pr\u00e9parer une sortie en canyon ou en grotte.\n\nUNE TOUCHE, TOUT LE MONDE SAIT\n\u2022 STOP, OK, Donne du mou, Remonte la corde\u00a0: les codes du sifflet en gros boutons, utilisables avec des gants ou un \u00e9cran mouill\u00e9.\n\u2022 Chaque signal arrive avec le nom de son \u00e9metteur, en vibrations, en coups de sifflet et en alerte plein \u00e9cran.\n\u2022 Vous voyez qui l'a re\u00e7u, qui l'a vu, et qui ne l'a pas encore re\u00e7u.\n\nSUR VOTRE MONTRE\n\u2022 Montres Amazfit (Zepp OS 3 ou plus r\u00e9cent)\u00a0: signaux, r\u00e9ponses rapides et SOS, depuis l'app Siflo du Zepp Store.\n\u2022 Les signaux re\u00e7us vibrent au poignet. La montre passe par votre t\u00e9l\u00e9phone\u00a0: elle ne d\u00e9tient aucune cl\u00e9 et n'envoie rien quand il est hors de port\u00e9e.\n\nTOUT POUR COMMUNIQUER EN SORTIE\n\u2022 Messages texte, photos et vocaux courts, au groupe ou \u00e0 une personne\u00a0; r\u00e9actions, modification et suppression.\n\u2022 Appels vocaux en t\u00eate-\u00e0-t\u00eate par internet, chiffr\u00e9s de bout en bout, qui sonnent comme un appel t\u00e9l\u00e9phonique.\n\u2022 Topo du groupe\u00a0: les pages et PDF de la description de la sortie, gard\u00e9s sur le t\u00e9l\u00e9phone de chaque membre et lisibles sans r\u00e9seau.\n\u2022 Avant de partir\u00a0: une liste \u00e0 cocher par activit\u00e9, et une fiche s\u00e9curit\u00e9 hors ligne pour alerter et faire signe aux secours.\n\u2022 SOS avec votre position, relay\u00e9 \u00e0 tous les utilisateurs de Siflo \u00e0 port\u00e9e, qui continue de sonner \u00e9cran \u00e9teint\u00a0; aussi par SMS aux num\u00e9ros choisis par le groupe.\n\u2022 Depuis le lien d'un partenaire (guide, base de canyon), un groupe avec ses secouristes v\u00e9rifi\u00e9s.\n\u2022 Vos propres signaux pour toute activit\u00e9, et votre position partag\u00e9e seulement quand vous le d\u00e9cidez.\n\u2022 Fonds de discussion selon l\u2019activit\u00e9, et photo de groupe choisie par les admins.\n\nPRIV\u00c9 PAR CONCEPTION\n\u2022 Aucun compte, aucun num\u00e9ro de t\u00e9l\u00e9phone, aucune annonce.\n\u2022 Chiffrement de bout en bout\u00a0: m\u00eame nos serveurs relais ne peuvent pas lire vos messages.\n\u2022 Le protocole est v\u00e9rifi\u00e9 avec des outils de preuve formelle et mis \u00e0 l'\u00e9preuve avec des messages malform\u00e9s ou pi\u00e9g\u00e9s.\n\u2022 Votre position n\u2019est partag\u00e9e qu\u2019avec votre accord. Dans un SOS, elle est lisible par tous les t\u00e9l\u00e9phones Siflo \u00e0 port\u00e9e, pour que les secours la trouvent.\n\u2022 Les inconnus \u00e0 port\u00e9e voient un nom public, et votre pseudo seulement dans un SOS. Ils peuvent toutefois reconna\u00eetre votre t\u00e9l\u00e9phone d\u2019une sortie \u00e0 l\u2019autre.\n\nSiflo est gratuite et le restera.\n\nSiflo compl\u00e8te le sifflet et la radio, elle ne les remplace pas. Les ondes ne traversent pas la roche.\n\nCETTE VERSION F-DROID\n\u2022 La m\u00eame Siflo que sur Google Play, construite sans aucune biblioth\u00e8que Google : ni services Google Play, ni Firebase.\n\u2022 Elle n'a donc ni liaison Wi-Fi par Nearby, ni montre Wear OS ou Garmin, ni pourboires, ni notifications push : relais internet allum\u00e9, Siflo interroge le relais elle-m\u00eame, ce qui consomme un peu plus de batterie.\n\u2022 Sign\u00e9e avec la cl\u00e9 de Siflo, pas celle de Google Play : elle ne peut pas mettre \u00e0 jour une Siflo install\u00e9e depuis Google Play, ni l'inverse. Pour passer de l'une \u00e0 l'autre, d\u00e9sinstallez d'abord l'autre.\n",
+          "featureGraphic": "featureGraphic_fn1-LC5A0ZarGdsRL_y6r8BmUR0QvdqxUpHleF-Tzj8=.png",
+          "icon": "icon_PALYY3bKnA9RRxKigr73af3ozbOfw0KKOHw-TyzQvLg=.png",
+          "name": "Siflo",
+          "phoneScreenshots": [
+            "01-offgrid.png",
+            "02-chat.png",
+            "03-talkie.png",
+            "04-film.png",
+            "05-light.png",
+            "06-point-sun.png",
+            "07-signals.png",
+            "08-sos.png"
+          ],
+          "summary": "Messages, signaux, cartes 3D et itin\u00e9raires pour le groupe, m\u00eame sans internet.",
+          "whatsNew": "Nouvelle barre d'onglets, le bouton Siflo au bout.\nAppels vocaux par internet.\nDiscussions verrouill\u00e9es derri\u00e8re un code secret.\nSignaux (d\u00e9sormais un sifflet) et talkie \u00e0 deux, si les deux sont d'accord.\nUne discussion par lien de contact rejoint l'ordinaire, talkie, appels et Signaux compris.\nRevoir la pr\u00e9sentation depuis le guide.\nCarte du groupe : satellite, relief et neige.\nDix langues de plus, dont l'arabe et l'ukrainien.\nChiffrement post-quantique pour les contacts et les serveurs.\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "app.siflo": [
+      {
+        "added": 1797715311000,
+        "apkName": "app.siflo_430099.apk",
+        "hash": "e3834775a48d45aab1bf074d735637406fd0b6867d398e8bdb1653db2f306079",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "packageName": "app.siflo",
+        "sig": "27a9dd26f1662d434cd2261a053ba3db",
+        "signer": "bfb97c6414e7d6665edc0bc4036b3dbcea22c01bffebb4aaed3377ba04b36742",
+        "size": 20786527,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_ADVERTISE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.NEARBY_WIFI_DEVICES",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.MANAGE_OWN_CALLS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            null
+          ],
+          [
+            "app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 430099,
+        "versionName": "0.43.0"
+      },
+      {
+        "added": 1797715310000,
+        "apkName": "app.siflo_420099.apk",
+        "hash": "2d7f8e35710dd190be1388bb0b4675b41bd5f312eca316e6cc139f475e2720f0",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a"
+        ],
+        "packageName": "app.siflo",
+        "sig": "27a9dd26f1662d434cd2261a053ba3db",
+        "signer": "bfb97c6414e7d6665edc0bc4036b3dbcea22c01bffebb4aaed3377ba04b36742",
+        "size": 20778935,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_ADVERTISE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.NEARBY_WIFI_DEVICES",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.MANAGE_OWN_CALLS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            null
+          ],
+          [
+            "app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 420099,
+        "versionName": "0.42.0"
+      }
+    ]
+  }
+}

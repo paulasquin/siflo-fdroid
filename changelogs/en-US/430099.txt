@@ -1,0 +1,9 @@
+New tab bar, with the Siflo button at its end.
+Voice calls over the internet.
+Locked chats behind a secret code.
+Signals (now a whistle) and talkie between two people, once both agree.
+A contact-link chat joins the ordinary one, talkie, calls and Signals included.
+Replay the introduction from the guide.
+Group map: satellite, relief and snow.
+Ten more languages, Arabic and Ukrainian among them.
+Post-quantum encryption for contacts and servers.

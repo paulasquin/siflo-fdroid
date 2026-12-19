@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="siflo.png" name="Siflo" pubkey="308205323082031aa0030201020209008284096a2d6bb3b0300d06092a864886f70d01010c05003046310b300906035504061302465231143012060355040a130b47756172646961205341533121301f060355040313185369666c6f20462d44726f6964207265706f7369746f72793020170d3236313231383133343833325a180f32313236313132343133343833325a3046310b300906035504061302465231143012060355040a130b47756172646961205341533121301f060355040313185369666c6f20462d44726f6964207265706f7369746f727930820222300d06092a864886f70d01010105000382020f003082020a0282020100dfe3924df919fe66e8209e5e6852d3a230f76ddc0617e308675dc027b4084efde473f4cdac1b667b5b5b1540324a8679b8ea94dd058c46bcad3d7ef0d13327703fe009f8d9fe00a7ea368ca36be723da9a812e2257ae431a266952f65593ef8b71d0fdd5a9eb3ca12a3a3d01f5fa005fbf8deac4f507a858823ea1d7f19f98bffb858055a3932ff9019f50820fecc10d14574519e7d5b27727cfd7f0317fa28f135850cb5ce5839aab109828573fd27d882715feb903d9e497dee3ddba90aa82c551b704c905d984229fbd0d616dc91f6c9519a7077b784629e5b7f0948d448a56a081d4e8a0c186d1c69773e031d8b9dc1b546bb81cde6ca3327d7c84269059681f6051b5aff679d932858e9e02d0ef897db4c4825f1bbb131e59077ead074ff495f69fa6eccae671c46288f606bc712722b178ba54a39d163a2ce56451a8850ff1b734bbacae22aede9116c5762ea226442b4ff46f35a834c66f6fc4d76d1410509b9c32afe6bd0b2402604e40a2bbed5e90261612b7ae2566d05ad99d1e861d73ea7ffafbe31db8b50b7ba79d530b2906698af09af16cc4128a7abd0a3473ea704f6199c19021a7c40fc91ac94d73fa78098293f12b58d20468b8d4b88266f8a48629c4b32abc4fe4cb091fba8b5e13fe1020f98620c304fda0e6bf29934ff5f26d993185a3de629c35cf99f8132bf4b68a3d5ebad23ecab8329f52481e030203010001a321301f301d0603551d0e04160414bb78a61faf1666d6e13cc0e3ea1fa9178ad25185300d06092a864886f70d01010c05000382020100c6a19735084ed3d1b9899a51740209fdac45b034bf86fac17af9f1d631d80087dcf528b17b545eac5648ccf468936254ecdb72ab555c770d221691dd6fed6aebedfb7d3c8c1a8fe738505a5f28dcee8644c868e8370968befecacc7e63e94a1b0fc75c47c9c0e7cd8e74cab7a5cb934bf4c82576a2d536c9ddf13cc3fcc79328c23598de80c9ea2005bcb71efc91f5863f6ab836e3f46c0142c245a1924777ee0826e45e11f95789c55298c0a80ee79b9b3377c3b0c28e46ce5aad30240996e3d6d78b8ef6dc85e45031a114823e37e698e670233b6e0f004c037217d13e6d76cd942f62ed249b2640aeccac69dbeade47c3b05851ff7b1c85c20c5fad8aca10a2fd9f8dcf4110e71245e5a34f08e3734b81c184950e46e010db1b58b3dde07914eedec90f7403055088ee85035032e2da45ae04589542de902548ffa3868efa910852f507e467d21deece164e8b2f0de9c7abfe09337adb84d3a27b4f438f9e7d045b69259bbf64751322edaf12bf4c16b81f4c0a914c7ee46fb2cb3bd0ed0ade84f02dd1719095dd635a0ab909c96dab36cc9eb2709e520e2590fc937982b32cd5a53458b2d145db1cfb2fb349e6c8ff27c6b1b65efd374bacee9df6e42b1fd9e63d8e1a81635949c1eb1db7c0a0b1a10b6b2235e285ba835fd818b5ffe71608b377c0a8bc0b451bfd2b4f841d545733008a93e152b139d049c6c6361c9192" timestamp="1797715319" url="https://fdroid.siflo.app/repo" version="20002">
+		<description>Siflo for phones without Google services: the same app as on Google Play, built without any Google library, by Guardia SAS. Messages, signals and SOS hop from phone to phone, with or without a network. https://siflo.app/fdroid/</description>
+	</repo>
+	<application id="app.siflo">
+		<id>app.siflo</id>
+		<added>2026-12-19</added>
+		<lastupdated>2026-12-19</lastupdated>
+		<name>Siflo</name>
+		<summary>Messages, signals, 3D maps and routes for your group, even without internet.</summary>
+		<desc>Canyoning, climbing, caving, mountaineering, skiing, hiking, kayaking, expeditions: when there is no network, the waterfall roars or a ridge hides your partner, Siflo keeps your group in touch. Signals, messages, photos, voice and SOS hop from phone to phone, with or without a network.
+
+WORKS OFFLINE
+• Messages hop from phone to phone over Bluetooth, long range on compatible phones.
+• If one member has 4G, the whole group benefits: internet relays link distant sub-groups, and take over from each other if one stops answering.
+• Messages are kept and handed over to latecomers.
+• Range test mode: see which phones you reach, over which link and how far, and record the session to prepare a canyon or cave outing.
+
+ONE TAP, EVERYONE KNOWS
+• STOP, OK, Give rope, Pull up the rope: the whistle codes as big buttons, usable with gloves or a wet screen.
+• Each signal arrives with the name of who sent it, as vibrations, whistle blasts and a full-screen alert.
+• You see who received it, who saw it, and who has not yet.
+
+ON YOUR WATCH
+• Amazfit watches (Zepp OS 3 or newer): signals, quick replies and SOS, from the Siflo app in the Zepp store.
+• Signals you receive buzz on your wrist. The watch works through your phone: it holds no key and sends nothing when the phone is out of reach.
+
+EVERYTHING TO COMMUNICATE ON AN OUTING
+• Text messages, photos and short voice messages to the group or to one person; reactions, edits and deletions.
+• One-to-one voice calls over the internet, end-to-end encrypted, ringing like a phone call.
+• Group topo: the pages and PDFs of the route description, kept on every member's phone and readable without network.
+• Before you go: a checklist per activity, and an offline safety sheet to call for help and signal to rescuers.
+• SOS with your position, relayed to every Siflo user in range, that keeps ringing with the screen off; also by SMS to the numbers your group chose.
+• From a partner's link (a guide, a canyon base), a group with its verified rescuers.
+• Your own signals for any activity, and your position shared only when you decide.
+• Chat backgrounds for each activity, and a group photo chosen by the admins.
+
+PRIVATE BY DESIGN
+• No account, no phone number, no ads.
+• End-to-end encryption: not even our relay servers can read your messages.
+• The protocol is checked with formal proof tools and tested against malformed or crafted messages.
+• Your position is only shared with your consent. In an SOS, every Siflo phone in range can read it, so rescuers can find you.
+• Strangers in range see a public name, and your nickname only in an SOS. They can, however, recognize your phone from one outing to the next.
+
+Siflo is free and will stay free.
+
+Siflo adds to your whistle and radio; it does not replace them. Radio does not go through rock.
+
+THIS F-DROID BUILD
+• The same Siflo as on Google Play, built without any Google library: no Google Play services, no Firebase.
+• So it has no Wi-Fi links through Nearby, no Wear OS or Garmin watch, no tips and no push: with the internet relay on, Siflo asks the relay itself, which takes a little more battery.
+• Signed with Siflo's own key, not Google Play's: it cannot update a Siflo installed from Google Play, nor the reverse. To switch, uninstall the other one first.
+</desc>
+		<license>LicenseRef-Proprietary</license>
+		<categories>Messaging,Navigation</categories>
+		<category>Messaging</category>
+		<web>https://siflo.app</web>
+		<source></source>
+		<tracker></tracker>
+		<author>Guardia SAS</author>
+		<marketversion></marketversion>
+		<marketvercode>430099</marketvercode>
+		<antifeatures>NonFreeNet,TetheredNet,UpstreamNonFree</antifeatures>
+		<package>
+			<version>0.43.0</version>
+			<versioncode>430099</versioncode>
+			<apkname>app.siflo_430099.apk</apkname>
+			<hash type="sha256">e3834775a48d45aab1bf074d735637406fd0b6867d398e8bdb1653db2f306079</hash>
+			<size>20786527</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-12-19</added>
+			<sig>27a9dd26f1662d434cd2261a053ba3db</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_ADMIN,BLUETOOTH_ADVERTISE,BLUETOOTH_CONNECT,BLUETOOTH_SCAN,CAMERA,CHANGE_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_CONNECTED_DEVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_LOCATION,FOREGROUND_SERVICE_MEDIA_PROCESSING,FOREGROUND_SERVICE_MICROPHONE,FOREGROUND_SERVICE_PHONE_CALL,INTERNET,MANAGE_OWN_CALLS,MODIFY_AUDIO_SETTINGS,NEARBY_WIFI_DEVICES,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,USE_BIOMETRIC,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH"/>
+			<uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH_ADMIN"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a</nativecode>
+		</package>
+		<package>
+			<version>0.42.0</version>
+			<versioncode>420099</versioncode>
+			<apkname>app.siflo_420099.apk</apkname>
+			<hash type="sha256">2d7f8e35710dd190be1388bb0b4675b41bd5f312eca316e6cc139f475e2720f0</hash>
+			<size>20778935</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-12-19</added>
+			<sig>27a9dd26f1662d434cd2261a053ba3db</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_ADMIN,BLUETOOTH_ADVERTISE,BLUETOOTH_CONNECT,BLUETOOTH_SCAN,CAMERA,CHANGE_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_CONNECTED_DEVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_LOCATION,FOREGROUND_SERVICE_MEDIA_PROCESSING,FOREGROUND_SERVICE_MICROPHONE,FOREGROUND_SERVICE_PHONE_CALL,INTERNET,MANAGE_OWN_CALLS,MODIFY_AUDIO_SETTINGS,NEARBY_WIFI_DEVICES,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,USE_BIOMETRIC,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH"/>
+			<uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH_ADMIN"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a</nativecode>
+		</package>
+	</application>
+</fdroid>

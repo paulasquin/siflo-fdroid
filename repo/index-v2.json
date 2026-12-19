@@ -1,0 +1,461 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Siflo"
+    },
+    "description": {
+      "en-US": "Siflo for phones without Google services: the same app as on Google Play, built without any Google library, by Guardia SAS. Messages, signals and SOS hop from phone to phone, with or without a network. https://siflo.app/fdroid/"
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/siflo.png",
+        "sha256": "9439ec625bdb858e0f030c264d94a61c11d1164c315667ee99b1b8e667cf1bbb",
+        "size": 16326
+      }
+    },
+    "address": "https://fdroid.siflo.app/repo",
+    "timestamp": 1797715319000,
+    "categories": {
+      "Messaging": {
+        "name": {
+          "en-US": "Messaging"
+        }
+      },
+      "Navigation": {
+        "name": {
+          "en-US": "Navigation"
+        }
+      }
+    }
+  },
+  "packages": {
+    "app.siflo": {
+      "metadata": {
+        "added": 1797715310000,
+        "categories": [
+          "Messaging",
+          "Navigation"
+        ],
+        "lastUpdated": 1797715311000,
+        "license": "LicenseRef-Proprietary",
+        "webSite": "https://siflo.app",
+        "featureGraphic": {
+          "en-US": {
+            "name": "/app.siflo/en-US/featureGraphic_SM6pI9O8z2m2a32EjfiGoNUls3zdHyE-4aPhQ8fnEis=.png",
+            "sha256": "48cea923d3bccf69b66b7d848df886a0d525b37cdd1f213ee1a3e143c7e7122b",
+            "size": 304427
+          },
+          "fr-FR": {
+            "name": "/app.siflo/fr-FR/featureGraphic_fn1-LC5A0ZarGdsRL_y6r8BmUR0QvdqxUpHleF-Tzj8=.png",
+            "sha256": "7e7d7e2c2e40d196ab19db112ffcbaafc066511d10bddab15291e5785f93ce3f",
+            "size": 305642
+          }
+        },
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/01-offgrid.png",
+                "sha256": "bf3283eeeae1c518900d00205e0d75e8ce1ff1d2955d609ba199d04e2ed4bba4",
+                "size": 794273
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/02-chat.png",
+                "sha256": "23e24fd6f8c8794de49ea0e9bd0145797de2cf2628ebaf16d7b0b65ef3b42d24",
+                "size": 398950
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/03-talkie.png",
+                "sha256": "87bae528d7ae9b29775b27dc1c62dca3256c7a4fec855d8e36bd9ca6290f2aae",
+                "size": 200797
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/04-film.png",
+                "sha256": "f57b0a5ece8a47ad076fbf9e4185f227a10ece6befca51a9df44a7c0d38b572c",
+                "size": 1489421
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/05-light.png",
+                "sha256": "9f322acbdb549133fa5868b4d3bd232129dff4ba21018bb7d219cb8efbe5603f",
+                "size": 1057840
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/06-point-sun.png",
+                "sha256": "4a921f24c8766695e8b9cc79077b3b88771648de6f19069b0a91c7d98b87d786",
+                "size": 1029736
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/07-signals.png",
+                "sha256": "de9e4ff3fd0dc4defa33743816da60f68d0dbdf64bbc39ae04b28628428ccaf2",
+                "size": 217426
+              },
+              {
+                "name": "/app.siflo/en-US/phoneScreenshots/08-sos.png",
+                "sha256": "dc46f34a1363e6ebd7ac093ba38f8c672b24e32fbbf14ab8f9fa1aa87f779fc3",
+                "size": 172226
+              }
+            ],
+            "fr-FR": [
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/01-offgrid.png",
+                "sha256": "0ba1ddcabefc2b3c274ed3fea201ccc80303ae01089ce1899cbe803638e95317",
+                "size": 809035
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/02-chat.png",
+                "sha256": "7099e31ba1ab8de6a44d3084b03233492e849be1359337530082c34be7fada2e",
+                "size": 403687
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/03-talkie.png",
+                "sha256": "b9af430191b7f55fc7b0dc2575c7691e354d81a73133e1a7d15fc5069a5710ea",
+                "size": 202863
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/04-film.png",
+                "sha256": "9bd7824bf21ad577349d45a0511fe50647f2acd45a912ae9831c22cb74eb4f38",
+                "size": 1476856
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/05-light.png",
+                "sha256": "9333c3f21d1484eaa34490e6055a0116fc40598ecd92be2f48bf8b6ffeaecb67",
+                "size": 1062297
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/06-point-sun.png",
+                "sha256": "6ebbed9ecabd632f2d4cad82687a09a1be98f47f23a22cf6a4cb2d19f8c8bf77",
+                "size": 1003835
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/07-signals.png",
+                "sha256": "8d4b89d14416321cc6545eaf122e5c5c283cbd53e32226730844614cc7a30411",
+                "size": 219950
+              },
+              {
+                "name": "/app.siflo/fr-FR/phoneScreenshots/08-sos.png",
+                "sha256": "03e760a04e64c2e87d5214b4a31cb272de4233f63992ff94ce1af1a18aa55966",
+                "size": 178342
+              }
+            ]
+          }
+        },
+        "authorName": "Guardia SAS",
+        "name": {
+          "en-US": "Siflo",
+          "fr-FR": "Siflo"
+        },
+        "summary": {
+          "en-US": "Messages, signals, 3D maps and routes for your group, even without internet.",
+          "fr-FR": "Messages, signaux, cartes 3D et itinéraires pour le groupe, même sans internet."
+        },
+        "description": {
+          "en-US": "Canyoning, climbing, caving, mountaineering, skiing, hiking, kayaking, expeditions: when there is no network, the waterfall roars or a ridge hides your partner, Siflo keeps your group in touch. Signals, messages, photos, voice and SOS hop from phone to phone, with or without a network.\n\nWORKS OFFLINE\n• Messages hop from phone to phone over Bluetooth, long range on compatible phones.\n• If one member has 4G, the whole group benefits: internet relays link distant sub-groups, and take over from each other if one stops answering.\n• Messages are kept and handed over to latecomers.\n• Range test mode: see which phones you reach, over which link and how far, and record the session to prepare a canyon or cave outing.\n\nONE TAP, EVERYONE KNOWS\n• STOP, OK, Give rope, Pull up the rope: the whistle codes as big buttons, usable with gloves or a wet screen.\n• Each signal arrives with the name of who sent it, as vibrations, whistle blasts and a full-screen alert.\n• You see who received it, who saw it, and who has not yet.\n\nON YOUR WATCH\n• Amazfit watches (Zepp OS 3 or newer): signals, quick replies and SOS, from the Siflo app in the Zepp store.\n• Signals you receive buzz on your wrist. The watch works through your phone: it holds no key and sends nothing when the phone is out of reach.\n\nEVERYTHING TO COMMUNICATE ON AN OUTING\n• Text messages, photos and short voice messages to the group or to one person; reactions, edits and deletions.\n• One-to-one voice calls over the internet, end-to-end encrypted, ringing like a phone call.\n• Group topo: the pages and PDFs of the route description, kept on every member's phone and readable without network.\n• Before you go: a checklist per activity, and an offline safety sheet to call for help and signal to rescuers.\n• SOS with your position, relayed to every Siflo user in range, that keeps ringing with the screen off; also by SMS to the numbers your group chose.\n• From a partner's link (a guide, a canyon base), a group with its verified rescuers.\n• Your own signals for any activity, and your position shared only when you decide.\n• Chat backgrounds for each activity, and a group photo chosen by the admins.\n\nPRIVATE BY DESIGN\n• No account, no phone number, no ads.\n• End-to-end encryption: not even our relay servers can read your messages.\n• The protocol is checked with formal proof tools and tested against malformed or crafted messages.\n• Your position is only shared with your consent. In an SOS, every Siflo phone in range can read it, so rescuers can find you.\n• Strangers in range see a public name, and your nickname only in an SOS. They can, however, recognize your phone from one outing to the next.\n\nSiflo is free and will stay free.\n\nSiflo adds to your whistle and radio; it does not replace them. Radio does not go through rock.\n\nTHIS F-DROID BUILD\n• The same Siflo as on Google Play, built without any Google library: no Google Play services, no Firebase.\n• So it has no Wi-Fi links through Nearby, no Wear OS or Garmin watch, no tips and no push: with the internet relay on, Siflo asks the relay itself, which takes a little more battery.\n• Signed with Siflo's own key, not Google Play's: it cannot update a Siflo installed from Google Play, nor the reverse. To switch, uninstall the other one first.\n",
+          "fr-FR": "Canyon, escalade, spéléo, alpinisme, ski, rando, kayak, expédition : quand le réseau manque, que la cascade gronde ou qu'une arête cache votre partenaire, Siflo garde votre groupe en contact. Signaux, messages, photos, vocaux et SOS passent de téléphone en téléphone, avec ou sans réseau.\n\nFONCTIONNE HORS LIGNE\n• Les messages sautent de téléphone en téléphone par Bluetooth, en longue portée sur les téléphones compatibles.\n• Si un membre capte la 4G, tout le groupe en profite : des relais internet font le lien entre des sous-groupes éloignés, et prennent le relais l'un de l'autre si l'un ne répond plus.\n• Les messages sont gardés et transmis à ceux qui arrivent plus tard.\n• Mode test de portée : voyez quels téléphones vous atteignez, par quel lien et à quelle distance, et enregistrez la session pour préparer une sortie en canyon ou en grotte.\n\nUNE TOUCHE, TOUT LE MONDE SAIT\n• STOP, OK, Donne du mou, Remonte la corde : les codes du sifflet en gros boutons, utilisables avec des gants ou un écran mouillé.\n• Chaque signal arrive avec le nom de son émetteur, en vibrations, en coups de sifflet et en alerte plein écran.\n• Vous voyez qui l'a reçu, qui l'a vu, et qui ne l'a pas encore reçu.\n\nSUR VOTRE MONTRE\n• Montres Amazfit (Zepp OS 3 ou plus récent) : signaux, réponses rapides et SOS, depuis l'app Siflo du Zepp Store.\n• Les signaux reçus vibrent au poignet. La montre passe par votre téléphone : elle ne détient aucune clé et n'envoie rien quand il est hors de portée.\n\nTOUT POUR COMMUNIQUER EN SORTIE\n• Messages texte, photos et vocaux courts, au groupe ou à une personne ; réactions, modification et suppression.\n• Appels vocaux en tête-à-tête par internet, chiffrés de bout en bout, qui sonnent comme un appel téléphonique.\n• Topo du groupe : les pages et PDF de la description de la sortie, gardés sur le téléphone de chaque membre et lisibles sans réseau.\n• Avant de partir : une liste à cocher par activité, et une fiche sécurité hors ligne pour alerter et faire signe aux secours.\n• SOS avec votre position, relayé à tous les utilisateurs de Siflo à portée, qui continue de sonner écran éteint ; aussi par SMS aux numéros choisis par le groupe.\n• Depuis le lien d'un partenaire (guide, base de canyon), un groupe avec ses secouristes vérifiés.\n• Vos propres signaux pour toute activité, et votre position partagée seulement quand vous le décidez.\n• Fonds de discussion selon l’activité, et photo de groupe choisie par les admins.\n\nPRIVÉ PAR CONCEPTION\n• Aucun compte, aucun numéro de téléphone, aucune annonce.\n• Chiffrement de bout en bout : même nos serveurs relais ne peuvent pas lire vos messages.\n• Le protocole est vérifié avec des outils de preuve formelle et mis à l'épreuve avec des messages malformés ou piégés.\n• Votre position n’est partagée qu’avec votre accord. Dans un SOS, elle est lisible par tous les téléphones Siflo à portée, pour que les secours la trouvent.\n• Les inconnus à portée voient un nom public, et votre pseudo seulement dans un SOS. Ils peuvent toutefois reconnaître votre téléphone d’une sortie à l’autre.\n\nSiflo est gratuite et le restera.\n\nSiflo complète le sifflet et la radio, elle ne les remplace pas. Les ondes ne traversent pas la roche.\n\nCETTE VERSION F-DROID\n• La même Siflo que sur Google Play, construite sans aucune bibliothèque Google : ni services Google Play, ni Firebase.\n• Elle n'a donc ni liaison Wi-Fi par Nearby, ni montre Wear OS ou Garmin, ni pourboires, ni notifications push : relais internet allumé, Siflo interroge le relais elle-même, ce qui consomme un peu plus de batterie.\n• Signée avec la clé de Siflo, pas celle de Google Play : elle ne peut pas mettre à jour une Siflo installée depuis Google Play, ni l'inverse. Pour passer de l'une à l'autre, désinstallez d'abord l'autre.\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/app.siflo/en-US/icon_PALYY3bKnA9RRxKigr73af3ozbOfw0KKOHw-TyzQvLg=.png",
+            "sha256": "3c02d86376ca9c0f514712a282bef769fde8cdb39fc3428a387c3e4f2cd0bcb8",
+            "size": 15148
+          },
+          "fr-FR": {
+            "name": "/app.siflo/fr-FR/icon_PALYY3bKnA9RRxKigr73af3ozbOfw0KKOHw-TyzQvLg=.png",
+            "sha256": "3c02d86376ca9c0f514712a282bef769fde8cdb39fc3428a387c3e4f2cd0bcb8",
+            "size": 15148
+          }
+        },
+        "preferredSigner": "bfb97c6414e7d6665edc0bc4036b3dbcea22c01bffebb4aaed3377ba04b36742"
+      },
+      "versions": {
+        "e3834775a48d45aab1bf074d735637406fd0b6867d398e8bdb1653db2f306079": {
+          "added": 1797715311000,
+          "file": {
+            "name": "/app.siflo_430099.apk",
+            "sha256": "e3834775a48d45aab1bf074d735637406fd0b6867d398e8bdb1653db2f306079",
+            "size": 20786527
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "0.43.0",
+            "versionCode": 430099,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "bfb97c6414e7d6665edc0bc4036b3dbcea22c01bffebb4aaed3377ba04b36742"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADVERTISE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.NEARBY_WIFI_DEVICES"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.MANAGE_OWN_CALLS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_PHONE_CALL"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Messages over the internet go through Siflo's relays, and maps come from Siflo's map servers, whose code is not public. Messages between phones nearby need no server.",
+              "fr-FR": "Les messages par internet passent par les relais de Siflo, et les cartes viennent de ses serveurs de cartes, dont le code n'est pas public. Les messages entre téléphones proches n'ont besoin d'aucun serveur."
+            },
+            "TetheredNet": {
+              "en-US": "The list of relays is built into the app and signed by Siflo; it cannot be pointed at another server.",
+              "fr-FR": "La liste des relais est intégrée à l'app et signée par Siflo ; on ne peut pas la remplacer par un autre serveur."
+            },
+            "UpstreamNonFree": {
+              "en-US": "Siflo's source code is not public.",
+              "fr-FR": "Le code source de Siflo n'est pas public."
+            }
+          }
+        },
+        "2d7f8e35710dd190be1388bb0b4675b41bd5f312eca316e6cc139f475e2720f0": {
+          "added": 1797715310000,
+          "file": {
+            "name": "/app.siflo_420099.apk",
+            "sha256": "2d7f8e35710dd190be1388bb0b4675b41bd5f312eca316e6cc139f475e2720f0",
+            "size": 20778935
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a"
+            ],
+            "versionName": "0.42.0",
+            "versionCode": 420099,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "bfb97c6414e7d6665edc0bc4036b3dbcea22c01bffebb4aaed3377ba04b36742"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADVERTISE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.NEARBY_WIFI_DEVICES"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.MANAGE_OWN_CALLS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_PHONE_CALL"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "app.siflo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Messages over the internet go through Siflo's relays, and maps come from Siflo's map servers, whose code is not public. Messages between phones nearby need no server.",
+              "fr-FR": "Les messages par internet passent par les relais de Siflo, et les cartes viennent de ses serveurs de cartes, dont le code n'est pas public. Les messages entre téléphones proches n'ont besoin d'aucun serveur."
+            },
+            "TetheredNet": {
+              "en-US": "The list of relays is built into the app and signed by Siflo; it cannot be pointed at another server.",
+              "fr-FR": "La liste des relais est intégrée à l'app et signée par Siflo ; on ne peut pas la remplacer par un autre serveur."
+            },
+            "UpstreamNonFree": {
+              "en-US": "Siflo's source code is not public.",
+              "fr-FR": "Le code source de Siflo n'est pas public."
+            }
+          }
+        }
+      }
+    }
+  }
+}

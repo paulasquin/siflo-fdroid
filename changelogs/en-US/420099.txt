@@ -1,0 +1,10 @@
+New tab bar, with the Siflo button at its end.
+Voice calls: call a contact over the internet.
+Locked chats: hide a conversation behind a secret code.
+Signals and talkie between two people, once both agree.
+Contact info and your past groups.
+Group map: satellite, relief and snow.
+Tap a @mention to write to them; polls can be edited.
+Ten more languages, Arabic and Ukrainian among them.
+Post-quantum encryption for contacts and Siflo's servers.
+Fixes from a full review of the app.
